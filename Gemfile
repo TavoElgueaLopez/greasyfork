@@ -94,3 +94,7 @@ group :test do
   gem 'mocha'
   gem 'selenium-webdriver'
 end
+
+gem "activestorage", "8.1.1", source: "https://patch.socket.dev/patch-registry/gem/e11b90ec-f1cd-47ed-882b-fa9d68ec32f9/b83fcc74-c6a5-4e8a-b9a1-2ae1cce13520/", require: false # added by socket-patch (transitive dependency)
+gem "rack-session", "2.1.1", source: "https://patch.socket.dev/patch-registry/gem/95179669-a4ec-47f8-801d-94fc816cecf9/8d179406-72a5-4195-8092-a84d5438baef/", require: false # added by socket-patch (transitive dependency)
+gem "websocket-driver", "0.8.0", source: "https://patch.socket.dev/patch-registry/gem/8e1a5372-d855-4a78-9775-e6ebb1d2b115/ba7c82fa-71b9-483e-a285-7d6f44f541cc/", require: false # added by socket-patch (transitive dependency)
